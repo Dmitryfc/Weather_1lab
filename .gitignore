@@ -1,0 +1,24 @@
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Секреты и конфигурация
+.env
+
+# База данных и выходные отчёты
+*.db
+*.sqlite
+*.sqlite3
+weather_report.md
+
+# Настройки IDE и ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
